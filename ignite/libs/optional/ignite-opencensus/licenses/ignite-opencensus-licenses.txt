@@ -1,0 +1,13 @@
+// ------------------------------------------------------------------
+// List of ignite-opencensus module's dependencies provided as a part of this distribution
+// which licenses differ from Apache Software License.
+// ------------------------------------------------------------------
+
+==============================================================================
+For io.grpc:grpc-context (https://github.com/grpc/grpc-java) io.grpc:grpc-context:jar:1.62.2
+==============================================================================
+This product bundles io.grpc:grpc-context which is available under a:
+Apache 2.0. For details, see https://opensource.org/licenses/Apache-2.0.
+
+
+

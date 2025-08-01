@@ -1,0 +1,4 @@
+*.jar
+*.log
+work/
+bin/
